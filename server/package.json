@@ -1,0 +1,37 @@
+{
+  "name": "server",
+  "version": "1.0.0",
+  "main": "index.js",
+  "scripts": {
+    "start": "node index.js",
+    "dev": "nodemon index.js",
+    "clear-cache": "node scripts/clear_user_cache.js",
+    "migrate-images": "node scripts/migrate_campaign_images.js",
+    "test": "echo \"Error: no test specified\" && exit 1"
+  },
+  "keywords": [],
+  "author": "",
+  "license": "ISC",
+  "type": "commonjs",
+  "description": "",
+  "dependencies": {
+    "axios": "^1.18.0",
+    "bcryptjs": "^3.0.3",
+    "bullmq": "^5.79.1",
+    "cors": "^2.8.6",
+    "crypto": "^1.0.1",
+    "dotenv": "^17.4.2",
+    "express": "^5.2.1",
+    "form-data": "^4.0.6",
+    "imap-simple": "^5.1.0",
+    "ioredis": "^5.11.1",
+    "jsonwebtoken": "^9.0.3",
+    "mailparser": "^3.9.28",
+    "mongoose": "^9.7.0",
+    "morgan": "^1.12.1",
+    "multer": "^2.2.0",
+    "nodemailer": "^10.0.10",
+    "nodemon": "^3.1.14",
+    "socket.io": "^4.8.3"
+  }
+}

@@ -1,0 +1,64 @@
+# Dependencies
+node_modules/
+client/node_modules/
+server/node_modules/
+*/node_modules/
+
+# Environment Variables & Secrets
+.env
+.env.local
+.env.development.local
+.env.test.local
+.env.production.local
+*.env
+client/.env
+server/.env
+
+# Production Build Outputs
+dist/
+build/
+client/dist/
+client/build/
+server/dist/
+*.tsbuildinfo
+
+# Uploaded Files & Media Storage
+server/uploads/*
+!server/uploads/.gitkeep
+uploads/*
+
+# Logs & Webhook Debug Files
+*.log
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+pnpm-debug.log*
+server/webhook_payload_log.json
+webhook_payload_log.json
+*.log.json
+*.md
+
+# Scratch Files & Temporary Scripts
+scratch/
+scripts/
+client/scratch/
+server/scratch/
+*-scratch.js
+update-pass-scratch.js
+temp/
+tmp/
+
+# IDE & OS Specific Files
+.DS_Store
+.DS_Store?
+._*
+Thumbs.db
+ehthumbs.db
+.idea/
+.vscode/
+*.swp
+*.swo
+
+# Test Coverage
+coverage/
+.nyc_output/

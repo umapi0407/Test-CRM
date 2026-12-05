@@ -1,0 +1,7 @@
+{
+  "ignore": [
+    "webhook_payload_log.json",
+    "scratch/*",
+    "uploads/*"
+  ]
+}
